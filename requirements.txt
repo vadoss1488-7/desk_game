@@ -1,0 +1,21 @@
+# client (рекоменд.)
+PySide6
+pydantic
+
+# client (альт. вариант на asyncio)
+qasync
+websockets
+
+# server (рекоменд.)
+fastapi
+uvicorn[standard]
+pydantic
+orjson
+
+# dev & packaging
+pyinstaller
+pytest
+black
+ruff
+mypy
+python-dotenv
